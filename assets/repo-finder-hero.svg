@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-labelledby="title desc">
+  <title id="title">Repo Finder</title>
+  <desc id="desc">A project flows through Repo Finder into a short list of useful repositories.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101a32"/>
+      <stop offset="0.56" stop-color="#172b48"/>
+      <stop offset="1" stop-color="#123b46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6ee7f9"/>
+      <stop offset="1" stop-color="#45c7a1"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#b1d5f0" stroke-opacity=".075"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1100" height="320" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1098" height="318" rx="19" fill="none" stroke="#8ab5ce" stroke-opacity=".3"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="46" y="49" width="154" height="26" rx="13" fill="#25465b"/>
+    <circle cx="62" cy="62" r="4" fill="#6ee7b7"/>
+    <text x="74" y="67" fill="#a8f2dd" font-size="11" font-weight="700" letter-spacing="1.2">AGENT SKILL</text>
+    <text x="44" y="153" fill="#f4f8ff" font-size="64" font-weight="700" letter-spacing="-3">Repo Finder</text>
+    <text x="48" y="194" fill="#d1e2f3" font-size="23">Find the right tools for your project.</text>
+    <text x="48" y="232" fill="#9fb9cf" font-size="16">Project-aware recommendations · Clear explanations</text>
+    <path d="M51 265H270" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <g fill="none" stroke="#66d9d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M756 158H793"/>
+      <path d="M867 158H900V88H925"/>
+      <path d="M900 158H925"/>
+      <path d="M900 158V228H925"/>
+    </g>
+    <rect x="664" y="116" width="92" height="84" rx="14" fill="#203b53" stroke="#608aa4"/>
+    <g fill="none" stroke="#bdd8e9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M688 142h17l5 5h21v23h-43z"/>
+      <path d="M698 180h23"/>
+    </g>
+    <rect x="793" y="120" width="74" height="74" rx="20" fill="url(#accent)"/>
+    <g fill="none" stroke="#12374a" stroke-width="3.5" stroke-linecap="round">
+      <circle cx="824" cy="150" r="13"/>
+      <path d="m834 160 12 12"/>
+    </g>
+    <g fill="#203b53" stroke="#608aa4">
+      <rect x="925" y="67" width="125" height="43" rx="9"/>
+      <rect x="925" y="137" width="125" height="43" rx="9"/>
+      <rect x="925" y="207" width="125" height="43" rx="9"/>
+    </g>
+    <g fill="#72e1b7">
+      <circle cx="944" cy="88" r="5"/>
+      <circle cx="944" cy="158" r="5"/>
+      <circle cx="944" cy="228" r="5"/>
+    </g>
+    <g stroke="#a9c6d8" stroke-width="3" stroke-linecap="round">
+      <path d="M960 83h67m-67 10h43"/>
+      <path d="M960 153h67m-67 10h43"/>
+      <path d="M960 223h67m-67 10h43"/>
+    </g>
+  </g>
+</svg>

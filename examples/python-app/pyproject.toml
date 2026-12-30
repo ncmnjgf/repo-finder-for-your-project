@@ -1,0 +1,5 @@
+[project]
+name = "repo-finder-example"
+version = "0.1.0"
+description = "A small example application for Repo Finder"
+requires-python = ">=3.10"
